@@ -1,0 +1,5 @@
+/boot
+/dev/mapper/vg-root
+/dev/mapper/vg-swap
+/dev/mapper/vg-home
+/dev/mapper/vg-var
